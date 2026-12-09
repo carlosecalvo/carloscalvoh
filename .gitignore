@@ -2,5 +2,9 @@
 .Rhistory
 .RData
 .Ruserdata
-public
-resources
+.DS_Store
+/.quarto/
+/_site/
+
+**/*.quarto_ipynb
+node_modules/

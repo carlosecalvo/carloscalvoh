@@ -1,0 +1,102 @@
+---
+title: "Research"
+---
+
+## Current project
+
+### Global Synthesis of Socioecological Contexts of Artisanal and Small-Scale Mining
+
+University of Notre Dame, 2026 to present. PI: Arun Agrawal; Co-PI: Drew Marcantonio.
+
+Artisanal and small-scale mining (ASM) supports millions of households, but it is
+also tied to pollution, health harms and conflict, and the evidence on it is
+scattered across case studies and disconnected datasets. We are building a
+harmonized, georeferenced database that brings this evidence together, to ask
+which ecological, social and economic conditions are associated with conflict
+and with peacebuilding potential in ASM landscapes.
+
+<!-- TODO(Carlos): link the database and papers here when they are public. -->
+
+## Publications
+
+<!-- Source: Notre Dame CV (2026-10-07). DOIs checked against Crossref 2026-12-09. -->
+
+### Journal articles
+
+Muller, L. C. F. E., Bell, A. R., Buisson, M.-C., **Calvo-Hernandez, C.**, Gbodji, K.,
+Obahoundje, S., Zane, G., & Schaafsma, M. (2026). The role of climate and loan
+financing information on solar irrigation adoption among cocoa farmers in Ghana.
+*Ecological Economics*, 243, 108925.
+[doi:10.1016/j.ecolecon.2026.108925](https://doi.org/10.1016/j.ecolecon.2026.108925)
+
+Siddiqi, S. M., Mingoya-LaFortune, C., Chari, R., Preston, B. L., Gahlon, G.,
+**Calvo-Hernandez, C.**, Huttinger, A., Stephenson, S. R., & Madrigano, J. (2023).
+The Road to Justice40: Organizer and policymaker perspectives on the historical
+roots of and solutions for environmental justice inequities in U.S. cities.
+*Environmental Justice*.
+[doi:10.1089/env.2022.0038](https://doi.org/10.1089/env.2022.0038)
+
+Zhang, W., Elias, M., Meinzen-Dick, R., Swallow, K., **Calvo-Hernandez, C.**, &
+Nkonya, E. (2021). Soil health and gender: Why and how to identify the linkages.
+*International Journal of Agricultural Sustainability*, 19(3-4), 269-287.
+[doi:10.1080/14735903.2021.1906575](https://doi.org/10.1080/14735903.2021.1906575)
+
+Bell, A. R., **Calvo-Hernandez, C.**, & Oppenheimer, M. (2019). Migration,
+intensification, and diversification as adaptive strategies.
+*Socio-Environmental Systems Modelling*, 1.
+[doi:10.18174/sesmo.2019a16102](https://doi.org/10.18174/sesmo.2019a16102)
+
+### Conference proceedings
+
+Atshan, S., **Calvo-Hernandez, C.**, Gulden, T., & Frank, A. (2024). Natural language
+processing of structured text elicitations around the replicability of scientific
+claims. In *Proceedings of the 2023 Conference of the Computational Social Science
+Society of the Americas*. Springer Proceedings in Complexity.
+[doi:10.1007/978-3-031-64193-0_20](https://doi.org/10.1007/978-3-031-64193-0_20)
+
+### Reports and tools
+
+Calkins, A., Absher, S., Emslie, P., Gadwah-Meaden, C., Gromis, A., Light, T.,
+Morgan, A. C., Nguyen, A., Robles, N. M., Williamson, S., **Calvo-Hernandez, C.**,
+Bicksler, B., & Lichte, K. J. (2024). *Recruiter Management in the Department of
+the Air Force*. RAND Corporation, RR-A2181-1.
+[Link](https://www.rand.org/pubs/research_reports/RRA2181-1.html)
+
+Miro, M. E., Dolan, F., Sudkamp, K. M., Martini, J., Patel, K. V., &
+**Calvo-Hernandez, C.** (2023). *A Hotter and Drier Future Ahead: An Assessment of
+Climate Change in U.S. Central Command*. RAND Corporation.
+[PDF](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2300/RRA2338-1/RAND_RRA2338-1.pdf)
+
+Allendorf, E., Noyes, A., Stark, A., Martini, J., et al. (incl.
+**Calvo-Hernandez, C.**) (2023). *Planning for an Uncertain Future: What
+Climate-Related Conflict Could Mean for U.S. Central Command*. RAND Corporation.
+[PDF](https://www.rand.org/content/dam/rand/pubs/research_briefs/RBA2300/RBA2338-1/RAND_RBA2338-1.pdf)
+
+Madrigano, J., **Calvo-Hernandez, C.**, Stephenson, S. R., Youngblood, A.,
+Siddiqi, S., Gahlon, G., Huttinger, A., Chari, R., & Preston, B. L. (2022).
+*Environmental Racism: A Tool for Exploring the Enduring Legacy of Redlining on
+Urban Environments*. RAND Corporation.
+[PDF](https://www.rand.org/content/dam/rand/pubs/tools/TLA1400/TLA1456-1/RAND_TLA1456-1.pdf)
+
+Lempert, R. J., Popper, S. W., & **Calvo-Hernandez, C.** (2022). *Transportation
+Planning for Uncertain Times: A Practical Guide to Decision Making Under Deep
+Uncertainty for MPOs*. U.S. Federal Highway Administration, FHWA-HEP-22-031.
+[Link](https://rosap.ntl.bts.gov/gsearch?ref=docDetails&sm_report_number=FHWA-HEP-22-031)
+
+Groves, D. G., Syme, J., Molina-Perez, E., **Calvo-Hernandez, C.**, et al. (2020).
+*The Benefits and Costs of Decarbonizing Costa Rica's Economy*. RAND Corporation
+and Inter-American Development Bank.
+[doi:10.18235/0002867](https://doi.org/10.18235/0002867)
+
+### Working papers and book chapters
+
+Zhang, W., Walker, D., **Calvo-Hernandez, C.**, Elias, M., Meinzen-Dick, R. S., &
+Nkonya, E. (2019). *Gendered Opportunities for Improving Soil Health: A Conceptual
+Framework to Help Set the Research Agenda*. IFPRI Discussion Paper 1822.
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3371230)
+
+Zhang, W., Gowdy, J., Bassi, A. M., Santamaria, M., DeClerck, F., et al. (incl.
+**Calvo-Hernandez, C.**) (2018). Systems thinking: An approach for understanding
+"eco-agri-food systems". In *TEEB for Agriculture & Food: Scientific and Economic
+Foundations* (Ch. 2, pp. 17-55). UN Environment.
+[PDF](https://teebweb.org/wp-content/uploads/2018/11/Ch2.pdf)

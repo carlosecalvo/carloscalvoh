@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+// Fonts from the old Wowchemy "Minimal" font set
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap');
+
+$font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "Roboto Mono", SFMono-Regular, Menlo, monospace;
+$headings-font-family: "Montserrat", "Roboto", sans-serif;
+$headings-font-weight: 700;
+
+// Shared geometry: light (Cosmo) and dark (Darkly) ship different spacing,
+// which made the page jump when toggling. Pin to Darkly's values for both.
+$navbar-padding-y: 1rem;
+$nav-link-padding-x: 2rem;
+$enable-rounded: true;
+
+/*-- scss:rules --*/
+.navbar-title { font-family: $headings-font-family; font-weight: 700; }
+
+// Education list with graduation caps (as on the old site)
+ul.edu-list {
+  list-style: none;
+  padding-left: 0;
+  li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    margin-bottom: 0.9rem;
+  }
+  .bi { font-size: 1.25rem; line-height: 1.4; color: $primary; }
+  .edu-inst { opacity: 0.8; }
+}

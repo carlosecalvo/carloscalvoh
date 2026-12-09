@@ -1,17 +1,19 @@
+# Netlify builds this Quarto site with the official Quarto plugin.
+# The plugin installs Quarto and runs `quarto render` before the build step.
+# Netlify cannot run R/Python, so computational posts rely on `freeze: auto`
+# (render locally and commit `_freeze/`).
+
 [build]
-command = 'hugo'
-publish = 'public'
+  publish = "_site"
+  # No-op: rendering happens in the plugin. Set explicitly so it overrides any
+  # old `hugo` command still saved in the Netlify UI.
+  command = "echo 'Site rendered by @quarto/netlify-plugin-quarto'"
+
 [build.environment]
-HUGO_VERSION = '0.101.0'
+  # Pin Quarto to the version used locally (plugin reads this env var).
+  QUARTO_VERSION = "1.11.9"
+  # Site was created on Node 16 (EOL); the Quarto plugin needs a current Node.
+  NODE_VERSION = "22"
 
-
-[context]
-[context.branch-deploy]
-command = 'hugo -F -b $DEPLOY_PRIME_URL'
-
-[context.deploy-preview]
-command = 'hugo -F -b $DEPLOY_PRIME_URL'
-
-[context.production]
-[context.production.environment]
-HUGO_ENV = 'production'
+[[plugins]]
+  package = "@quarto/netlify-plugin-quarto"

@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Carlos Calvo-Hernandez"
+  site-url: https://carloscalvo.netlify.app
+  description: "Researcher working on artisanal and small-scale mining, climate adaptation and environmental peacebuilding."
+  favicon: images/avatar.jpg
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: blog.qmd
+        text: Blog
+    right:
+      - icon: github
+        href: https://github.com/carlosecalvo
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/carlos-calvo-hernandez/
+        aria-label: LinkedIn
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=4AX4i3wAAAAJ&hl=en
+        aria-label: Google Scholar
+  page-footer:
+    left: "© 2026 Carlos Calvo-Hernandez"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme-light.scss, styles.scss]
+      dark: [darkly, theme-dark.scss, styles.scss]
+    toc: false
+    smooth-scroll: true
+
+execute:
+  freeze: auto
