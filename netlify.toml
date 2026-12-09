@@ -10,8 +10,9 @@
   command = "echo 'Site rendered by @quarto/netlify-plugin-quarto'"
 
 [build.environment]
-  # Pin Quarto to the version used locally (plugin reads this env var).
-  QUARTO_VERSION = "1.11.9"
+  # Pin Quarto to the version used locally. The plugin uses this as the GitHub
+  # release tag, so it needs the "v" prefix.
+  QUARTO_VERSION = "v1.11.9"
   # Site was created on Node 16 (EOL); the Quarto plugin needs a current Node.
   NODE_VERSION = "22"
 
