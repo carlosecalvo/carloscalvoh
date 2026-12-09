@@ -1,0 +1,4 @@
+# Options shared by every post
+freeze: true
+title-block-banner: false
+toc: true

@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+// "Apogee Light": the dark-mode Apogee palette with the lights on.
+// Same violet navbar and gold accents; only the page brightness changes.
+
+// Page
+$body-bg: #f6f3fb;          // faint lavender
+$body-color: #2a2140;       // violet-tinted near-black text
+$border-color: #e3dcf0;
+
+// Brand
+$primary: #5e42a6;          // Apogee purple (7.8:1 on white)
+$link-color: #5e42a6;
+$link-hover-color: #312450;
+$headings-color: #312450;   // deep violet
+
+// Navbar (identical to dark mode)
+$navbar-bg: #312450;
+$navbar-fg: #f2be4e;
+$navbar-hl: #ffe1a0;
+
+// Footer
+$footer-bg: #f1ecf9;
+$footer-fg: #5a4f73;
+
+// Code
+$code-block-bg: #f1ecf9;
+
+/*-- scss:rules --*/
+$apogee-gold: #e0a526;
+
+.navbar-title { color: $apogee-gold; }
+
+h2, h3 { color: #5e42a6; }
+
+// Gold accents only on decorative elements (too light for body text)
+ul.edu-list .bi { color: $apogee-gold; }
+
+::selection { background: rgba(224, 165, 38, 0.3); }

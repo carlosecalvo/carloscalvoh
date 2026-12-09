@@ -1,0 +1,59 @@
+---
+title: "Carlos Calvo-Hernandez"
+subtitle: "Postdoctoral Research Associate in Sustainability, University of Notre Dame"
+image: images/avatar.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/carlosecalvo
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/carlos-calvo-hernandez/
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=4AX4i3wAAAAJ&hl=en
+---
+
+I am a Postdoctoral Research Associate in Sustainability at the University of
+Notre Dame, appointed at the [Pulte Institute for Global Development](https://pulte.nd.edu/)
+and supported by the [Just Transformations to Sustainability Initiative](https://sustainabilityinitiative.nd.edu/)
+(JTS) and the [Environmental Change Initiative](https://environmentalchange.nd.edu/)
+(ECI). I work on socio-environmental systems, climate risk and data analysis.
+
+My research asks how rural communities respond to environmental change: how
+climate information shapes adaptation decisions, and how extraction, livelihoods
+and conflict interact in resource-dependent landscapes. I combine discrete choice
+experiments, participatory methods, social-ecological systems modeling and
+geospatial analysis.
+
+Since February 2026 I have led a global synthesis of the socioecological
+contexts of artisanal and small-scale mining (ASM), working toward a global
+database, under the mentorship of Drew Marcantonio and Arun Agrawal.
+See [Research](research.qmd).
+
+I hold a PhD and an MPhil in Policy Analysis from the RAND School of Public
+Policy. My dissertation examined climate risk communication and the mental
+models of cocoa farmers in Ghana. Before Notre Dame I worked at the RAND
+Corporation, where I remain an Adjunct Associate Policy Researcher, and earlier
+at NYU's Institute for Policy Integrity, the International Food Policy Research
+Institute, the Research Foundation of CUNY and the Inter-American Development Bank.
+
+## Education
+
+<ul class="edu-list">
+<li><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><div><strong>PhD in Policy Analysis</strong>, 2025<br><span class="edu-inst">RAND School of Public Policy</span></div></li>
+<li><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><div><strong>Complex Systems Summer School</strong>, 2023<br><span class="edu-inst">Santa Fe Institute</span></div></li>
+<li><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><div><strong>MPhil in Policy Analysis</strong>, 2021<br><span class="edu-inst">RAND School of Public Policy</span></div></li>
+<li><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><div><strong>MPA in International Policy and Management</strong>, 2017<br><span class="edu-inst">New York University</span></div></li>
+<li><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><div><strong>BSc in Mathematics</strong>, 2012<br><span class="edu-inst">Universidad Nacional Autónoma de México</span></div></li>
+</ul>
+
+## Interests
+
+Climate adaptation · Artisanal and small-scale mining · Environmental conflict
+and peacebuilding · Discrete choice experiments · Social-ecological systems ·
+Geospatial analysis

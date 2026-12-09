@@ -1,0 +1,18 @@
+---
+title: "Hi there"
+author: "Carlos Calvo-Hernandez"
+date: "2022-07-07"
+image: mika-sleep.jpeg
+---
+
+## My first post on this website
+
+Hi! I've been meaning to do this for a loooooong time. Guess I finally got to it!
+
+Enjoy my weird ramblings and random failures turned into teaching moments.
+
+A pic of sleepy Mika for your trouble:
+
+![Mika the dog](mika-sleep.jpeg)
+
+OK, bye!
