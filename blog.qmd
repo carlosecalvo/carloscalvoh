@@ -1,11 +1,34 @@
 ---
 title: "Blog"
 listing:
-  contents: posts
-  sort: "date desc"
-  type: default
-  categories: true
-  feed: true
+  - id: posts
+    contents: posts
+    sort: "date desc"
+    type: default
+    categories: true
+    feed: true
+  - id: notes
+    contents: notes
+    sort: "date desc"
+    type: table
+    fields: [date, title, description]
+    sort-ui: false
+    filter-ui: false
+    feed: true
+language:
+  listing-page-no-matches: "Nothing here yet."
 page-layout: full
 title-block-banner: false
 ---
+
+## Posts
+
+::: {#posts}
+:::
+
+## Notes
+
+Short pieces: one idea, under 500 words. Some grow into full posts later.
+
+::: {#notes}
+:::

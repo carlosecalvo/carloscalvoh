@@ -1,0 +1,4 @@
+# Options shared by every short note
+freeze: true
+title-block-banner: false
+categories: [Notes]

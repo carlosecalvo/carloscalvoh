@@ -2,11 +2,9 @@
 title: "One missing \"v\": moving this site to Quarto"
 description: "The site moved from Hugo to Quarto. The first deploy failed on a single character, and the explanation was in a few lines of someone else's code."
 author: "Carlos Calvo-Hernandez"
-date: "2026-12-10"
+date: "2026-12-28"
 categories: [methods, tools]
-draft: true
 ---
-
 
 I resurrected this website this month (with a lot of help from Claude Code). The old version ran on Hugo with an academic theme that I set up in 2022 and never touched again, mostly because touching it filled my soul with absolute dread. The new one runs on [Quarto](https://quarto.org), which I already use for research papers and slides. One tool for writing, analysis and publishing means one less thing to forget how to maintain. And then... Profit(?)!
 

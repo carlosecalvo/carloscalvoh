@@ -1,0 +1,63 @@
+---
+title: "Hi again: I study why good information doesn't always change what people do"
+description: "A new role at Notre Dame, the question that ties my work together, and what this blog will be."
+author: "Carlos Calvo-Hernandez"
+date: "2026-12-28"
+categories: [about, climate-adaptation, mining]
+---
+
+The last time I wrote here was in 2022, with a promise of "weird ramblings" and
+a photo of my dog, Mika, asleep. A lot has happened since. I finished my PhD in Policy
+Analysis at the RAND School of Public Policy in September 2025, and in February 2026 I
+moved to the University of Notre Dame as a Postdoctoral Research Associate, at the Pulte Institute for Global Development. Mika now has a giant backyard, but still, mostly, sleeps!
+
+## The question underneath everything
+
+Most of my work circles around one question: **when people face environmental pressure,
+what actually changes what they do?** Not what a model assumes they will do, but
+what they choose, or would choose, with the money, land, information, and other assets they have.
+
+I know! This sounds like a question only an academic would ask. But there are very
+concrete ones hiding inside it. Why does a farmer ignore a perfectly good forecast?
+When does gold pay for a school, and when does it leave a community with debt and
+mercury? Does a peacebuilding program deal with what is actually driving the conflict? Is it better to leave cookies with milk or hay to Santa Claus? (Okay, that last one is not really my research, but 'tis the season.)
+
+## What I'm working on
+
+**Climate information for farmers.** For my dissertation I worked with cocoa
+farmers in Ghana, starting with participatory workshops in twelve communities
+and ending with a choice experiment with 578 farmers. They chose between hypothetical
+solar irrigation packages, or keeping things as they were. Two things drove most of
+their choices: the monthly loan cost, and how much of the farm would get irrigated.
+Climate information mattered less, and only some of it. A forecast of more dry days in
+a row made farmers more likely to choose irrigation. A forecast of total seasonal
+rainfall made no detectable difference. The details are in
+[this paper](https://doi.org/10.1016/j.ecolecon.2026.108925), led by Lotte Muller, and
+I'll talk about this more in depth in other posts. The next thing I would love to understand is what happens when all those individual choices add up to a community-level outcome, like water availability or cocoa yields.
+
+**Artisanal and small-scale mining.** Millions of households depend on small-scale
+mining, often for gold, and it is tied to pollution, health harms and conflict.
+The evidence about it is scattered across hundreds of case studies and datasets
+that don't talk to each other. With Arun Agrawal and Drew Marcantonio, I'm
+leading a global synthesis to bring that evidence together, so we can ask better questions, and understand the context surrounding small-scale mining a bit better.
+
+**Environmental peacebuilding.** I also work on the peacebuilding question above, about what peacebuilding programs address. More on this when I can share it.
+
+## What this blog will be
+
+I want to help people who make or shape decisions: program managers,
+policy analysts, funders, journalists, and anyone curious about how environmental
+change plays out on the ground. The journal articles are on the
+[Research](../../research.qmd) page for those who want the full version.
+
+You'll find two kinds of pieces here:
+
+- **Posts**, about once a month: one argument or finding, explained in plain
+  language, with the evidence behind it.
+- **Notes**, shorter and more frequent: an idea, a method that worked, or
+  something I got wrong. Some of them will grow into posts (or trees, probably trees).
+
+Most of it will be in English. When a piece matters especially to readers in
+Latin America, it will also appear in Spanish.
+
+**Next up:** the forecast that moved farmers' choices, and the one that didn't.
