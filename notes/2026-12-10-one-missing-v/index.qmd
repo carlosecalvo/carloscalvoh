@@ -1,0 +1,44 @@
+---
+title: "One missing \"v\": moving this site to Quarto"
+description: "The site moved from Hugo to Quarto. The first deploy failed on a single character, and the explanation was in a few lines of someone else's code."
+author: "Carlos Calvo-Hernandez"
+date: "2026-12-10"
+categories: [methods, tools]
+draft: true
+---
+
+
+I resurrected this website this month (with a lot of help from Claude Code). The old version ran on Hugo with an academic theme that I set up in 2022 and never touched again, mostly because touching it filled my soul with absolute dread. The new one runs on [Quarto](https://quarto.org), which I already use for research papers and slides. One tool for writing, analysis and publishing means one less thing to forget how to maintain. And then... Profit(?)!
+
+The move itself was quick. Claude Code makes these types of "mechanical" processes very straightforward. The first deploy was not.
+
+## The failure
+
+Netlify, my site's host, builds the site with an official Quarto plugin, which downloads Quarto
+before building. I pinned the version I use locally, `1.11.9`. The build died one second in:
+
+```
+HttpError: Not Found
+In "onPreBuild" event in "@quarto/netlify-plugin-quarto"
+```
+
+Version 1.11.9 definitely exists. So what wasn't found? I thought: "Not one of 'those' moments! Please!" I foresaw an unending, multi-hour debugging and Stack Overflow-reading process. Boy, was I wrong.
+
+## The fix
+
+The part of the plugin that matters is about 15 lines. It takes the version you give it and
+asks GitHub for a release with exactly that tag. Quarto's release tags are
+written `v1.11.9`, with a **"v"** at the beginning. Without it, GitHub finds nothing and says so. Yes! I know! Details matter.
+
+Changing `1.11.9` to `v1.11.9` fixed it. That's it! That's the story.
+
+## What I took from it
+
+As always, READ YOUR ERROR MESSAGES. "Not Found" is a precise message. It means something looked for an exact thing and didn't find that thing. The useful question is not "is my version real?" but "what 'thing' was looked up, and where?" Answering it took two minutes of reading
+code I didn't write (thanks, Claude Code), and that was faster than any amount of guessing.
+
+The same habit applies well beyond build tools. When a dataset merge drops half
+its rows, or a lookup returns blanks, the first move is to check the exact keys
+being matched, not whether the data exists.
+
+READ YOUR ERROR MESSAGES!
